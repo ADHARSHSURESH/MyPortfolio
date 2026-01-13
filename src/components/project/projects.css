@@ -1,0 +1,52 @@
+#tle h1{
+    text-align: center;
+}
+
+#heeader{
+    /* border: 2px solid black; */
+    display: flex;
+    gap: 50px;
+    margin-left: 100px;
+    width: 85%;
+    /* background-color: red; */
+    
+    
+}
+#pro{
+    border-top: 20px solid black;
+
+    width: 400px;
+    height: 600px;
+    gap: 20px;
+    border: 2px solid black;
+    border-radius: 50px;
+    background-color:rgb(120, 117, 117);
+}
+#pro img{
+    position: relative;
+    top: 50px;
+    left: 50px;
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+}
+#pro h1{
+    position: relative;
+    top: 50px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    color:snow;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#pro p{
+    position: relative;
+    top: 60px;
+    left: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+#too p{
+    position: relative;
+    left: 130px;
+}

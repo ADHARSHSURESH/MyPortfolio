@@ -1,0 +1,52 @@
+#contactt h1{
+    text-align: center;
+}
+#boxct {
+    display: flex;
+    /* background-color: red; */
+    width: 100%;
+    height: 300px;
+    gap: 20px;
+}
+#minboxct {
+    
+     
+     border-radius: 10px;
+    border: 2px solid black;
+    width: 350px;
+    height: 300px;
+    margin-left: 10px;
+}
+#minboxct i{
+    position: relative;
+    top: 25px;
+    left: 150px;
+    font-size: 50px;
+}
+#minboxct h1{
+     position: relative ;
+     
+    
+   
+    top: 50px; 
+}
+#minboxct p{
+    text-align: center;
+    position:relative;
+    top:50px;
+    /* margin-left: 80px; */
+    font-weight: bold;
+    font-size: 17px;
+    /* background-color: red; */
+}
+#ten{
+    position: relative;
+    top: 50px;
+    left: 20px;
+    display: flex;
+    gap: 20px;
+}
+#sub input{
+    width: 300px;
+    height: 50px;
+}
